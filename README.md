@@ -23,7 +23,7 @@ All contracts are deployed only on BNB Smart Chain mainnet (Chain ID: 56).
 |----------|---------|
 | PerpetualFutures (proxy) | [0xa11e95DD56cDb943a7962BdC833c38FE2D6cb8e1](https://bscscan.com/address/0xa11e95DD56cDb943a7962BdC833c38FE2D6cb8e1) |
 | PerpetualFutures (implementation) | [0xBfe661b7Ac85AF2223F1A69869986947Fdf72b7C](https://bscscan.com/address/0xBfe661b7Ac85AF2223F1A69869986947Fdf72b7C) |
-| MulticallExecutor | [0xd1b6fDeF4972ED0bf92483b2041573830EED0ad5](https://bscscan.com/address/0xd1b6fDeF4972ED0bf92483b2041573830EED0ad5) |
+| MulticallExecutor | [0xe202811cb510E9b2b1333Df181dCDf2a82dfB87f](https://bscscan.com/address/0xe202811cb510E9b2b1333Df181dCDf2a82dfB87f) |
 | USDT (collateral, BSC-USD) | [0x55d398326f99059fF775485246999027B3197955](https://bscscan.com/address/0x55d398326f99059fF775485246999027B3197955) |
 | Pyth oracle | [0x4D7E825f80bDf85e913E0DD2A2D54927e9dE1594](https://bscscan.com/address/0x4D7E825f80bDf85e913E0DD2A2D54927e9dE1594) |
 
